@@ -2,32 +2,31 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Arctic Blast™ — Fast-Acting Topical Cooling Pain Relief Drops</title>
-  <meta name="description" content="Discover Arctic Blast topical cooling liquid drops for fast-acting comfort on sore muscles, stiff joints, and minor backaches. Clean, non-greasy relief." />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-  <title>Arctic Blast™ — Fast-Acting Topical Pain Relief Solution</title>
-  <meta name="description" content="Targeted cooling relief for sore muscles, stiff joints, and minor backaches. Discover the fast-absorbing liquid drop solution." />
+  <title>Arctic Blast™ — Cryo-Cooling Liquid Relief Solution</title>
+  <meta name="description" content="Experience fast-acting topical cooling comfort with Arctic Blast™. Interactive relief estimator, active formula breakdown, and limited batch availability." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-  <!-- Subtle Top Ambient Glow -->
-  <div class="ambient-bg" aria-hidden="true"></div>
+  <!-- Top Scroll Progress Bar -->
+  <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
 
-  <!-- Sleek FOMO Urgency Ticker Bar -->
+  <!-- Animated Aurora Mesh Background -->
+  <div class="aurora-backdrop" aria-hidden="true">
+    <div class="aurora-orb orb-1"></div>
+    <div class="aurora-orb orb-2"></div>
+    <div class="aurora-orb orb-3"></div>
+  </div>
+
+  <!-- FOMO Urgency Ticker Bar -->
   <div class="fomo-top-bar" role="region" aria-label="Promotional availability">
     <div class="container fomo-top-inner">
       <div class="fomo-top-left">
         <span class="live-dot" aria-hidden="true"></span>
-        <span><strong>Limited Batch Alert:</strong> Promotional stock reserved for <span class="countdown-chip" id="top-countdown">14:59</span></span>
+        <span><strong>Flash Batch Alert:</strong> Special bundle access closes in <span class="countdown-chip" id="top-countdown">14:59</span></span>
       </div>
       <a href="https://fc269-7h17jx1x75s28dl-duf8.hop.clickbank.net" class="fomo-top-cta" target="_blank" rel="noopener noreferrer">
         Click Here for Your Solution &rarr;
@@ -35,19 +34,20 @@
     </div>
   </div>
 
-  <!-- Premium Glassmorphic White Header -->
+  <!-- Glassmorphic Header -->
   <header class="site-header" id="top">
     <div class="container header-inner">
       <a href="#top" class="logo" aria-label="Arctic Blast Home">
         <span class="logo-mark" aria-hidden="true">
-          <svg width="28" height="28" viewBox="0 0 28 28" fill="none">
-            <rect width="28" height="28" rx="9" fill="url(#logoGrad)" />
-            <path d="M14 6.5C14 6.5 9.2 12.1 9.2 15.8a4.8 4.8 0 0 0 9.6 0c0-3.7-4.8-9.3-4.8-9.3Z" fill="#FFFFFF" />
-            <circle cx="12.6" cy="16.4" r="1.15" fill="#7DD3FC" />
+          <svg width="30" height="30" viewBox="0 0 30 30" fill="none">
+            <rect width="30" height="30" rx="10" fill="url(#logoGrad)" />
+            <path d="M15 7C15 7 9.8 13.1 9.8 17.1a5.2 5.2 0 0 0 10.4 0C20.2 13.1 15 7 15 7Z" fill="#FFFFFF" />
+            <circle cx="13.5" cy="17.8" r="1.3" fill="#7DD3FC" />
             <defs>
-              <linearGradient id="logoGrad" x1="0" y1="0" x2="28" y2="28" gradientUnits="userSpaceOnUse">
-                <stop stop-color="#0EA5E9" />
-                <stop offset="1" stop-color="#0369A1" />
+              <linearGradient id="logoGrad" x1="0" y1="0" x2="30" y2="30" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#06B6D4" />
+                <stop offset="0.55" stop-color="#0284C7" />
+                <stop offset="1" stop-color="#4F46E5" />
               </linearGradient>
             </defs>
           </svg>
@@ -56,9 +56,10 @@
       </a>
 
       <nav class="desktop-nav" aria-label="Primary navigation">
-        <a href="#solution">Your Solution</a>
-        <a href="#formula">Active Formula</a>
-        <a href="#how-it-works">How It Works</a>
+        <a href="#estimator">Relief Estimator</a>
+        <a href="#timeline">Cooling Timeline</a>
+        <a href="#formula">Formula</a>
+        <a href="#packages">Bundles</a>
         <a href="#faq">FAQ</a>
       </nav>
 
@@ -87,9 +88,10 @@
 
     <div class="mobile-nav" id="mobile-nav" hidden>
       <div class="container mobile-nav-inner">
-        <a href="#solution">Your Solution</a>
+        <a href="#estimator">Relief Estimator</a>
+        <a href="#timeline">Cooling Timeline</a>
         <a href="#formula">Active Formula</a>
-        <a href="#how-it-works">How It Works</a>
+        <a href="#packages">Bundle Options</a>
         <a href="#faq">FAQ</a>
         <a
           href="https://fc269-7h17jx1x75s28dl-duf8.hop.clickbank.net"
@@ -104,36 +106,39 @@
   </header>
 
   <main>
-    <!-- Hero Section with Kinetic Typography & Animated Visual -->
+    <!-- Hero Section with Live Particle Canvas & Interactive 3D Stage -->
     <section class="hero">
+      <canvas class="hero-particles" id="hero-particles" aria-hidden="true"></canvas>
+
       <div class="container hero-grid">
         <div class="hero-copy">
-          <div class="hero-badge hero-anim" style="--delay: 0.05s">
+          <div class="hero-badge hero-anim" style="--delay: 0.04s">
             <span class="badge-ping" aria-hidden="true"></span>
-            <span>Targeted Cooling Pain Relief Solution</span>
+            <span>Cryo-Cooling Liquid Drop Technology</span>
           </div>
 
           <h1 class="kinetic-title">
-            <span class="line-mask"><span class="line-inner" style="--delay: 0.12s">Stop managing discomfort.</span></span>
-            <span class="line-mask"><span class="line-inner" style="--delay: 0.24s">Experience <span class="text-gradient-flow">instant cooling relief</span></span></span>
-            <span class="line-mask"><span class="line-inner" style="--delay: 0.36s">in just 3–4 drops.</span></span>
+            <span class="line-mask"><span class="line-inner" style="--delay: 0.1s">Targeted relief that</span></span>
+            <span class="line-mask"><span class="line-inner" style="--delay: 0.22s"><span class="text-gradient-aurora">cools on contact</span></span></span>
+            <span class="line-mask"><span class="line-inner" style="--delay: 0.34s">without heavy pills.</span></span>
           </h1>
 
-          <p class="hero-subtitle hero-anim" style="--delay: 0.46s">
-            Arctic Blast™ pairs <strong>10% Menthol</strong>, <strong>3% Camphor</strong>, and fast-penetrating <strong>DMSO</strong> in a clean, non-greasy liquid drop solution—designed for sore muscles, stiff joints, and everyday backaches.
+          <p class="hero-subtitle hero-anim" style="--delay: 0.44s">
+            Powered by <strong>10% Menthol</strong>, <strong>3% Camphor</strong>, and rapid-penetrating <strong>DMSO</strong>, Arctic Blast™ glides onto sore joints, lower backs, and stiff muscles—absorbing cleanly in seconds.
           </p>
 
-          <!-- Primary FOMO Solution Card -->
-          <div class="fomo-solution-box hero-anim" style="--delay: 0.56s">
-            <div class="fomo-meter-header">
-              <span class="fomo-alert-text">
+          <!-- FOMO Solution Action Card -->
+          <div class="fomo-hero-card hero-anim" style="--delay: 0.54s">
+            <div class="fomo-card-top">
+              <span class="batch-pill">
                 <span class="live-dot" aria-hidden="true"></span>
-                Today&apos;s Promotional Batch: <strong id="stock-percent">14% Remaining</strong>
+                <span>Batch Allocation: <strong id="stock-percent">14% Left</strong></span>
               </span>
-              <span class="fomo-timer-inline">Expires <strong id="hero-countdown">14:59</strong></span>
+              <span class="timer-inline">Hold expires <strong id="hero-countdown">14:59</strong></span>
             </div>
-            <div class="fomo-progress-track" aria-hidden="true">
-              <div class="fomo-progress-fill" id="stock-bar"></div>
+
+            <div class="stock-bar-track" aria-hidden="true">
+              <div class="stock-bar-fill"></div>
             </div>
 
             <a
@@ -146,80 +151,83 @@
               <span class="btn-arrow" aria-hidden="true">&rarr;</span>
             </a>
 
-            <div class="trust-row">
-              <span>&#10003; Direct Official Order</span>
+            <div class="hero-trust">
+              <span>&#10003; Official Checkout</span>
               <span>&#10003; 60-Day Money-Back Guarantee</span>
-              <span>&#10003; Multi-Bottle Savings</span>
+              <span>&#10003; Fast Dispatch</span>
             </div>
           </div>
         </div>
 
-        <!-- Animated Product Solution Visual Stage -->
-        <div class="hero-stage hero-anim" style="--delay: 0.3s">
-          <div class="solution-card-shell">
-            <div class="card-topbar">
+        <!-- Interactive 3D Tilt Product Stage -->
+        <div class="hero-stage hero-anim" style="--delay: 0.25s">
+          <div class="glass-stage tilt-card" data-tilt>
+            <div class="stage-header">
               <div class="dots" aria-hidden="true"><span></span><span></span><span></span></div>
-              <span class="stage-status">Cooling Bio-Penetration</span>
-              <span class="stage-pill">Active</span>
+              <span class="stage-tag">CRYOGENIC DROP SYSTEM</span>
+              <span class="stage-live">LIVE</span>
             </div>
 
-            <div class="stage-visual">
-              <!-- Expanding Cooling Ripples -->
-              <div class="ripple ripple-1" aria-hidden="true"></div>
-              <div class="ripple ripple-2" aria-hidden="true"></div>
+            <div class="stage-canvas-wrap">
+              <div class="ice-halo" aria-hidden="true"></div>
+              <div class="ripple r1" aria-hidden="true"></div>
+              <div class="ripple r2" aria-hidden="true"></div>
+              <div class="ripple r3" aria-hidden="true"></div>
 
-              <!-- Floating Bottle SVG -->
-              <div class="bottle-float">
+              <div class="bottle-levitate">
                 <svg class="bottle-svg" viewBox="0 0 260 310" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Arctic Blast Liquid Dropper Bottle">
-                  <ellipse cx="130" cy="284" rx="60" ry="10" fill="#E2E8F0" />
-                  <rect x="117" y="22" width="26" height="40" rx="13" fill="#0F172A" />
+                  <ellipse cx="130" cy="285" rx="64" ry="11" fill="rgba(14, 165, 233, 0.16)" />
+                  <rect x="117" y="20" width="26" height="42" rx="13" fill="#0F172A" />
                   <rect x="106" y="56" width="48" height="20" rx="6" fill="#E2E8F0" />
-                  <rect x="106" y="56" width="48" height="8" rx="4" fill="#F8FAFC" />
-                  <path d="M110 76H150L170 100V262C170 270.837 162.837 278 154 278H106C97.1634 278 90 270.837 90 262V100L110 76Z" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2" />
-                  <path d="M95 110H165V260C165 266.627 159.627 272 153 272H107C100.373 272 95 266.627 95 260V110Z" fill="#F0F9FF" />
-                  <rect x="96" y="122" width="68" height="122" rx="10" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5" />
-                  <rect x="96" y="122" width="68" height="30" rx="10" fill="url(#labelBlue)" />
-                  <rect x="96" y="140" width="68" height="12" fill="url(#labelBlue)" />
-                  <path d="M130 129C130 129 125 135 125 138.5A5 5 0 0 0 135 138.5C135 135 130 129 130 129Z" fill="#FFFFFF" />
-                  <text x="130" y="174" text-anchor="middle" fill="#0F172A" font-family="Plus Jakarta Sans, sans-serif" font-size="12" font-weight="800">ARCTIC</text>
-                  <text x="130" y="189" text-anchor="middle" fill="#0284C7" font-family="Plus Jakarta Sans, sans-serif" font-size="12" font-weight="800">BLAST</text>
-                  <line x1="110" y1="200" x2="150" y2="200" stroke="#E2E8F0" stroke-width="1.5" />
-                  <text x="130" y="215" text-anchor="middle" fill="#64748B" font-family="Inter, sans-serif" font-size="7" font-weight="700">LIQUID PAIN</text>
-                  <text x="130" y="225" text-anchor="middle" fill="#64748B" font-family="Inter, sans-serif" font-size="7" font-weight="700">RELIEF DROPS</text>
-                  <rect x="114" y="232" width="32" height="6" rx="3" fill="#E0F2FE" />
+                  <rect x="106" y="56" width="48" height="8" rx="4" fill="#FFFFFF" />
+                  <path d="M110 76H150L170 100V262C170 270.837 162.837 278 154 278H106C97.1634 278 90 270.837 90 262V100L110 76Z" fill="#FFFFFF" stroke="#BAE6FD" stroke-width="2" />
+                  <path d="M95 110H165V260C165 266.627 159.627 272 153 272H107C100.373 272 95 266.627 95 260V110Z" fill="url(#liquidTint)" />
+                  <rect x="96" y="122" width="68" height="124" rx="11" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5" />
+                  <rect x="96" y="122" width="68" height="32" rx="11" fill="url(#labelGrad)" />
+                  <rect x="96" y="141" width="68" height="13" fill="url(#labelGrad)" />
+                  <path d="M130 130C130 130 125 136 125 139.5A5 5 0 0 0 135 139.5C135 136 130 130 130 130Z" fill="#FFFFFF" />
+                  <text x="130" y="175" text-anchor="middle" fill="#0F172A" font-family="Plus Jakarta Sans, sans-serif" font-size="12" font-weight="800">ARCTIC</text>
+                  <text x="130" y="190" text-anchor="middle" fill="#0284C7" font-family="Plus Jakarta Sans, sans-serif" font-size="12" font-weight="800">BLAST</text>
+                  <line x1="110" y1="201" x2="150" y2="201" stroke="#E2E8F0" stroke-width="1.5" />
+                  <text x="130" y="216" text-anchor="middle" fill="#64748B" font-family="Inter, sans-serif" font-size="7" font-weight="700">COOLING PAIN</text>
+                  <text x="130" y="226" text-anchor="middle" fill="#64748B" font-family="Inter, sans-serif" font-size="7" font-weight="700">RELIEF DROPS</text>
+                  <rect x="114" y="233" width="32" height="6" rx="3" fill="#CFFAFE" />
                   <defs>
-                    <linearGradient id="labelBlue" x1="96" y1="122" x2="164" y2="152" gradientUnits="userSpaceOnUse">
-                      <stop stop-color="#0EA5E9" />
-                      <stop offset="1" stop-color="#0284C7" />
+                    <linearGradient id="liquidTint" x1="130" y1="110" x2="130" y2="272" gradientUnits="userSpaceOnUse">
+                      <stop stop-color="#ECFEFF" />
+                      <stop offset="1" stop-color="#E0F2FE" />
+                    </linearGradient>
+                    <linearGradient id="labelGrad" x1="96" y1="122" x2="164" y2="154" gradientUnits="userSpaceOnUse">
+                      <stop stop-color="#06B6D4" />
+                      <stop offset="0.55" stop-color="#0284C7" />
+                      <stop offset="1" stop-color="#4F46E5" />
                     </linearGradient>
                   </defs>
                 </svg>
               </div>
 
-              <!-- Floating Stat Cards -->
-              <div class="stat-float stat-left">
-                <span class="stat-kicker">Menthol Strength</span>
-                <strong class="count-up" data-target="10" data-suffix="%">10%</strong>
+              <div class="chip-float chip-1">
+                <span>Menthol Power</span>
+                <strong class="count-up" data-target="10" data-suffix=".0%">10.0%</strong>
               </div>
-              <div class="stat-float stat-right">
-                <span class="stat-kicker">Per Application</span>
+              <div class="chip-float chip-2">
+                <span>Clean Dry Feel</span>
+                <strong>Zero Grease</strong>
+              </div>
+            </div>
+
+            <div class="stage-footer">
+              <div class="stage-stat">
+                <span>Dosage</span>
                 <strong>3–4 Drops</strong>
               </div>
-            </div>
-
-            <!-- Live Animated KPI Strip -->
-            <div class="stage-metrics">
-              <div class="mini-metric">
-                <span>Formula Type</span>
-                <strong>Non-Greasy</strong>
+              <div class="stage-stat">
+                <span>Daily Cadence</span>
+                <strong>Up to 4x</strong>
               </div>
-              <div class="mini-metric">
-                <span>Daily Use</span>
-                <strong>Up to 3–4x</strong>
-              </div>
-              <div class="mini-metric">
+              <div class="stage-stat">
                 <span>Guarantee</span>
-                <strong><span class="count-up" data-target="60" data-suffix="-Day">60-Day</span></strong>
+                <strong class="count-up" data-target="60" data-suffix="-Day">60-Day</strong>
               </div>
             </div>
           </div>
@@ -227,238 +235,317 @@
       </div>
     </section>
 
-    <!-- Interactive "Find Your Solution" Section -->
-    <section class="section section-soft" id="solution">
+    <!-- Infinite Animated Gradient Marquee -->
+    <div class="marquee-strip" aria-hidden="true">
+      <div class="marquee-track">
+        <span>10% MENTHOL COOLING</span><span>•</span>
+        <span>DMSO TRANSDERMAL CARRIER</span><span>•</span>
+        <span>3% CAMPHOR RELIEF</span><span>•</span>
+        <span>NON-GREASY LIQUID DROPS</span><span>•</span>
+        <span>ARNICA &amp; EMU OIL</span><span>•</span>
+        <span>60-DAY GUARANTEE</span><span>•</span>
+        <span>10% MENTHOL COOLING</span><span>•</span>
+        <span>DMSO TRANSDERMAL CARRIER</span><span>•</span>
+        <span>3% CAMPHOR RELIEF</span><span>•</span>
+        <span>NON-GREASY LIQUID DROPS</span><span>•</span>
+        <span>ARNICA &amp; EMU OIL</span><span>•</span>
+        <span>60-DAY GUARANTEE</span><span>•</span>
+      </div>
+    </div>
+
+    <!-- Interactive Feature 1: Personalized Relief Estimator -->
+    <section class="section" id="estimator">
       <div class="container">
         <div class="section-header reveal">
-          <span class="eyebrow">Targeted Solution</span>
-          <h2>Choose where you need <span class="text-gradient-flow">fast relief</span> today.</h2>
-          <p>Tap an area below to see how Arctic Blast™ liquid drops target stubborn discomfort without heavy pills.</p>
+          <span class="eyebrow">Interactive Tool</span>
+          <h2>Build your <span class="text-gradient-aurora">custom relief plan</span> in seconds.</h2>
+          <p>Select your target discomfort zone and intensity below to generate your recommended daily drop routine.</p>
         </div>
 
-        <div class="solution-explorer reveal">
-          <div class="zone-tabs" role="tablist" aria-label="Target pain areas">
-            <button type="button" class="zone-tab is-active" role="tab" aria-selected="true" data-zone="0">
-              <span class="zone-icon" aria-hidden="true">01</span>
-              <span class="zone-copy">
-                <strong>Lower Back &amp; Spine</strong>
-                <span>Stiffness from sitting or lifting</span>
-              </span>
+        <div class="estimator-shell reveal">
+          <div class="estimator-controls">
+            <div class="control-block">
+              <label class="control-label">1. Select Your Target Zone</label>
+              <div class="pill-selector" id="zone-pills" role="group" aria-label="Target zone">
+                <button type="button" class="sel-pill is-active" data-area="Lower Back">Lower Back</button>
+                <button type="button" class="sel-pill" data-area="Knees &amp; Joints">Knees &amp; Joints</button>
+                <button type="button" class="sel-pill" data-area="Neck &amp; Shoulders">Neck &amp; Shoulders</button>
+                <button type="button" class="sel-pill" data-area="Legs &amp; Muscles">Legs &amp; Muscles</button>
+              </div>
+            </div>
+
+            <div class="control-block">
+              <label class="control-label" for="intensity-range">
+                2. Stiffness / Discomfort Level: <strong id="intensity-label">6 / 10 (Moderate)</strong>
+              </label>
+              <input
+                type="range"
+                id="intensity-range"
+                class="cool-slider"
+                min="1"
+                max="10"
+                value="6"
+              />
+              <div class="slider-scale">
+                <span>Mild (1)</span>
+                <span>Moderate (5)</span>
+                <span>Intense (10)</span>
+              </div>
+            </div>
+
+            <div class="control-block">
+              <label class="control-label">3. Daily Lifestyle</label>
+              <div class="pill-selector" id="mode-pills" role="group" aria-label="Lifestyle mode">
+                <button type="button" class="sel-pill is-active" data-mode="Desk &amp; Work">Desk &amp; Work</button>
+                <button type="button" class="sel-pill" data-mode="Active &amp; Sports">Active &amp; Sports</button>
+                <button type="button" class="sel-pill" data-mode="Morning Stiffness">Morning Stiffness</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="estimator-result">
+            <div class="result-top">
+              <span class="result-tag">Personalized Solution Output</span>
+              <span class="result-ready">Ready</span>
+            </div>
+            <h3 id="est-headline">Lower Back · 3–4 Drops Recommended</h3>
+            <p id="est-summary">
+              Ideal for moderate stiffness during Desk &amp; Work hours. Massage 3–4 drops onto clean, dry lower-back skin up to 3x daily for non-greasy cooling comfort under clothing.
+            </p>
+
+            <div class="result-stats">
+              <div class="res-box">
+                <span>Drop Dose</span>
+                <strong id="est-drops">3–4 Drops</strong>
+              </div>
+              <div class="res-box">
+                <span>Daily Frequency</span>
+                <strong id="est-freq">2–3x / day</strong>
+              </div>
+              <div class="res-box">
+                <span>Suggested Supply</span>
+                <strong id="est-bundle">3-Bottle Pack</strong>
+              </div>
+            </div>
+
+            <a
+              href="https://fc269-7h17jx1x75s28dl-duf8.hop.clickbank.net"
+              class="btn btn-fomo btn-xl btn-full fomo-sheen"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <span id="est-cta-text">Click Here for Your Lower Back Solution</span>
+              <span class="btn-arrow" aria-hidden="true">&rarr;</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Dark Glacial High-Contrast Section: Interactive Cooling Timeline -->
+    <section class="section section-glacial" id="timeline">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow eyebrow-ice">How It Activates</span>
+          <h2 class="text-white">Inside the first 3 minutes of contact.</h2>
+          <p class="text-glacial-muted">Tap each phase to see how Arctic Blast™ liquid drops transition from surface application to deep cooling comfort.</p>
+        </div>
+
+        <div class="timeline-shell reveal">
+          <div class="timeline-nav" role="tablist" aria-label="Activation phases">
+            <button type="button" class="tl-btn is-active" role="tab" aria-selected="true" data-phase="0">
+              <span class="tl-time">00s</span>
+              <span class="tl-label">Precision Drop</span>
             </button>
-            <button type="button" class="zone-tab" role="tab" aria-selected="false" data-zone="1">
-              <span class="zone-icon" aria-hidden="true">02</span>
-              <span class="zone-copy">
-                <strong>Knees &amp; Active Joints</strong>
-                <span>Everyday wear, stairs &amp; mobility</span>
-              </span>
+            <button type="button" class="tl-btn" role="tab" aria-selected="false" data-phase="1">
+              <span class="tl-time">15s</span>
+              <span class="tl-label">DMSO Carry</span>
             </button>
-            <button type="button" class="zone-tab" role="tab" aria-selected="false" data-zone="2">
-              <span class="zone-icon" aria-hidden="true">03</span>
-              <span class="zone-copy">
-                <strong>Neck &amp; Shoulders</strong>
-                <span>Desk tension &amp; tight muscles</span>
-              </span>
+            <button type="button" class="tl-btn" role="tab" aria-selected="false" data-phase="2">
+              <span class="tl-time">45s</span>
+              <span class="tl-label">Cryo Surge</span>
             </button>
-            <button type="button" class="zone-tab" role="tab" aria-selected="false" data-zone="3">
-              <span class="zone-icon" aria-hidden="true">04</span>
-              <span class="zone-copy">
-                <strong>Post-Workout Soreness</strong>
-                <span>Overworked calves, arms &amp; legs</span>
-              </span>
+            <button type="button" class="tl-btn" role="tab" aria-selected="false" data-phase="3">
+              <span class="tl-time">03m</span>
+              <span class="tl-label">Clean Comfort</span>
             </button>
           </div>
 
-          <div class="zone-panel" role="tabpanel">
-            <div class="zone-panel-top">
-              <span class="panel-pill" id="zone-badge">Solution · Lower Back</span>
-              <span class="panel-speed">Cooling on contact</span>
+          <div class="timeline-display">
+            <div class="tl-progress-bar">
+              <div class="tl-progress-fill" id="tl-fill"></div>
             </div>
-            <h3 id="zone-title">Direct liquid comfort for tight lower backs</h3>
-            <p id="zone-desc">
-              Instead of waiting on oral pills or struggling with messy back patches, massage 3–4 drops of Arctic Blast directly onto clean lower-back skin for fast cooling relief that dries clean under your shirt.
-            </p>
-            <ul class="zone-points" id="zone-points">
-              <li>Zero sticky residue or chalky marks on clothing</li>
-              <li>DMSO helps carry 10% Menthol &amp; 3% Camphor rapidly</li>
-              <li>Gentle enough to apply up to 3–4 times per day</li>
-            </ul>
-
-            <div class="zone-cta-wrap">
-              <a
-                href="https://fc269-7h17jx1x75s28dl-duf8.hop.clickbank.net"
-                class="btn btn-fomo btn-lg btn-full fomo-sheen"
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                <span>Click Here for Your Back Relief Solution</span>
-                <span class="btn-arrow" aria-hidden="true">&rarr;</span>
-              </a>
+            <div class="tl-content">
+              <span class="tl-badge" id="tl-badge">Phase 01 · Immediate Contact</span>
+              <h3 id="tl-title">Clean liquid dispersion without heavy cream</h3>
+              <p id="tl-desc">
+                Dispensing 3–4 liquid drops directly onto dry skin avoids the thick wax barrier of conventional rubs—spreading evenly in seconds.
+              </p>
             </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- Bento Grid: Formula & Why It Outperforms Creams -->
+    <!-- Bento Grid Formula Showcase with Interactive Spotlight Glow -->
     <section class="section" id="formula">
       <div class="container">
         <div class="section-header reveal">
           <span class="eyebrow">Active Formula</span>
-          <h2>Engineered for rapid absorption, not surface grease.</h2>
-          <p>Every ingredient works together so you get cooling comfort where it counts.</p>
+          <h2>Pure cooling potency, <span class="text-gradient-aurora">transparently formulated.</span></h2>
+          <p>Hover or tap any card to explore the synergistic ingredients inside every bottle.</p>
         </div>
 
         <div class="bento-grid">
-          <article class="bento-card bento-wide reveal">
-            <div class="bento-tag">Primary Analgesic · 10.0%</div>
-            <h3>High-Potency Menthol Cooling</h3>
-            <p>Triggers skin cold receptors immediately upon massage, creating an unmistakable cooling wave that helps quiet nagging pain signals fast.</p>
-            <div class="bento-bar-visual" aria-hidden="true">
-              <div class="bar-label"><span>Cooling Activation</span><span>Fast Contact</span></div>
-              <div class="bar-track"><div class="bar-fill fill-95"></div></div>
+          <article class="bento-card spotlight-card reveal">
+            <div class="bento-chip chip-cyan">10.0% Active Analgesic</div>
+            <h3>Menthol Cold-Receptor Activation</h3>
+            <p>High-strength menthol triggers TRPM8 cold receptors in the skin for an immediate cooling wave that distracts from localized soreness.</p>
+            <div class="meter-row" aria-hidden="true">
+              <span>Cooling Speed</span>
+              <div class="meter-bar"><div class="meter-fill" style="--w: 95%"></div></div>
             </div>
           </article>
 
-          <article class="bento-card reveal">
-            <div class="bento-tag">Carrier · DMSO</div>
-            <h3>Transdermal Delivery</h3>
-            <p>Dimethyl Sulfoxide helps carry soothing compounds cleanly through the outer skin barrier without heavy wax.</p>
-          </article>
-
-          <article class="bento-card reveal">
-            <div class="bento-tag">Active · 3.0%</div>
+          <article class="bento-card spotlight-card reveal">
+            <div class="bento-chip chip-indigo">3.0% Counter-Irritant</div>
             <h3>Synergistic Camphor</h3>
-            <p>A proven topical counter-irritant that works alongside menthol to ease localized muscle tension and stiffness.</p>
+            <p>Pairs directly with menthol to soothe stiff joints, muscle knots, and minor aches from daily strain or exercise.</p>
+            <div class="meter-row" aria-hidden="true">
+              <span>Muscle Comfort</span>
+              <div class="meter-bar"><div class="meter-fill" style="--w: 88%"></div></div>
+            </div>
           </article>
 
-          <article class="bento-card bento-wide reveal">
-            <div class="bento-tag">Botanical Conditioning Blend</div>
+          <article class="bento-card spotlight-card reveal">
+            <div class="bento-chip chip-teal">Transdermal Carrier</div>
+            <h3>Dimethyl Sulfoxide (DMSO)</h3>
+            <p>A fast-penetrating liquid carrier engineered to help active botanical and cooling compounds absorb rapidly without sticky buildup.</p>
+            <div class="meter-row" aria-hidden="true">
+              <span>Absorption Rate</span>
+              <div class="meter-bar"><div class="meter-fill" style="--w: 92%"></div></div>
+            </div>
+          </article>
+
+          <article class="bento-card spotlight-card reveal">
+            <div class="bento-chip chip-violet">Botanical Conditioning</div>
             <h3>Arnica, Emu Oil &amp; St. John&apos;s Wort</h3>
-            <p>Enriched with Arnica Montana Flower Extract, Emu Oil, Aloe Vera, Wintergreen Oil, and Calendula so your skin feels nourished—never dried out.</p>
+            <p>Blended with Aloe Vera, Calendula, and Wintergreen Oil to leave your skin soft, calm, and comfortable after every application.</p>
+            <div class="meter-row" aria-hidden="true">
+              <span>Skin Hydration</span>
+              <div class="meter-bar"><div class="meter-fill" style="--w: 90%"></div></div>
+            </div>
           </article>
         </div>
       </div>
     </section>
 
-    <!-- How It Works -->
-    <section class="section section-soft" id="how-it-works">
+    <!-- FOMO Bundle / Package Showcase -->
+    <section class="section section-soft" id="packages">
       <div class="container">
         <div class="section-header reveal">
-          <span class="eyebrow">30-Second Routine</span>
-          <h2>Three simple steps to feel the difference.</h2>
+          <span class="eyebrow">Limited Promotional Batch</span>
+          <h2>Lock in your supply before batch stock resets.</h2>
+          <p>Tap any option below to check live official pricing and secure multi-bottle savings.</p>
         </div>
 
-        <div class="steps-grid">
-          <article class="step-card reveal">
-            <div class="step-num">01</div>
-            <h3>Drop</h3>
-            <p>Dispense 3 to 4 liquid drops directly onto clean, dry skin over the affected muscle or joint.</p>
+        <div class="bundle-grid">
+          <article class="bundle-card reveal">
+            <div class="bundle-tier">Starter</div>
+            <h3>1 Bottle Supply</h3>
+            <p class="bundle-sub">30-day introductory supply for targeted daily use.</p>
+            <ul class="bundle-list">
+              <li>1x Arctic Blast™ Dropper Bottle</li>
+              <li>60-Day Money-Back Guarantee</li>
+            </ul>
+            <a
+              href="https://fc269-7h17jx1x75s28dl-duf8.hop.clickbank.net"
+              class="btn btn-outline btn-full"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Check 1-Bottle Price &rarr;
+            </a>
           </article>
 
-          <article class="step-card reveal">
-            <div class="step-num">02</div>
-            <h3>Massage</h3>
-            <p>Rub gently for a few seconds until absorbed—no thick white paste to wipe off—and wash hands.</p>
+          <article class="bundle-card is-popular reveal">
+            <div class="popular-ribbon">MOST CLAIMED · HIGH FOMO</div>
+            <div class="bundle-tier">Best Value</div>
+            <h3>3-Bottle Solution Pack</h3>
+            <p class="bundle-sub">Keep one at home, at your desk, and in your gym bag.</p>
+            <ul class="bundle-list">
+              <li>3x Arctic Blast™ Dropper Bottles</li>
+              <li>Multi-Bottle Bundle Savings</li>
+              <li>60-Day Money-Back Guarantee</li>
+            </ul>
+            <a
+              href="https://fc269-7h17jx1x75s28dl-duf8.hop.clickbank.net"
+              class="btn btn-fomo btn-lg btn-full fomo-sheen fomo-pulse"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Click Here for Your Solution &rarr;
+            </a>
           </article>
 
-          <article class="step-card reveal">
-            <div class="step-num">03</div>
-            <h3>Move Freely</h3>
-            <p>Feel the cooling relief settle in within minutes. Reapply up to 3–4 times daily as directed.</p>
+          <article class="bundle-card reveal">
+            <div class="bundle-tier">Family / Max Supply</div>
+            <h3>6-Bottle Maximum Pack</h3>
+            <p class="bundle-sub">Lowest per-bottle rate for long-term daily mobility.</p>
+            <ul class="bundle-list">
+              <li>6x Arctic Blast™ Dropper Bottles</li>
+              <li>Maximum Promotional Discount</li>
+              <li>60-Day Money-Back Guarantee</li>
+            </ul>
+            <a
+              href="https://fc269-7h17jx1x75s28dl-duf8.hop.clickbank.net"
+              class="btn btn-outline btn-full"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Check 6-Bottle Savings &rarr;
+            </a>
           </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- High-Converting FOMO Closing Section -->
-    <section class="section" id="claim">
-      <div class="container">
-        <div class="fomo-closing-card reveal">
-          <div class="closing-badge">
-            <span class="live-dot" aria-hidden="true"></span>
-            Limited Promotional Stock Available
-          </div>
-          <h2>Ready to try the cooling drop solution?</h2>
-          <p class="closing-desc">
-            Promotional multi-bottle bundles and seasonal savings are only held during active batch runs. Lock in your order on the official website before the current allocation closes.
-          </p>
-
-          <div class="closing-stats">
-            <div class="closing-stat">
-              <span>Reservation Timer</span>
-              <strong id="closing-countdown">14:59</strong>
-            </div>
-            <div class="closing-stat">
-              <span>Batch Inventory</span>
-              <strong class="text-danger">Low Stock</strong>
-            </div>
-            <div class="closing-stat">
-              <span>Protection</span>
-              <strong>60-Day Guarantee</strong>
-            </div>
-          </div>
-
-          <a
-            href="https://fc269-7h17jx1x75s28dl-duf8.hop.clickbank.net"
-            class="btn btn-fomo btn-xl fomo-sheen fomo-pulse"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <span>Click Here for Your Solution — Claim Offer Now</span>
-            <span class="btn-arrow" aria-hidden="true">&rarr;</span>
-          </a>
-
-          <p class="closing-note">Instant redirect to official encrypted checkout · No subscription required</p>
         </div>
       </div>
     </section>
 
     <!-- FAQ -->
-    <section class="section section-soft" id="faq">
+    <section class="section" id="faq">
       <div class="container faq-container">
         <div class="section-header reveal">
           <span class="eyebrow">FAQ</span>
-          <h2>Common questions answered.</h2>
+          <h2>Quick answers before you order.</h2>
         </div>
 
         <div class="faq-list reveal">
           <div class="faq-item">
             <button class="faq-question" type="button" aria-expanded="false">
-              <span>How quickly does Arctic Blast™ absorb?</span>
+              <span>How fast does Arctic Blast™ absorb?</span>
               <span class="faq-icon" aria-hidden="true">+</span>
             </button>
             <div class="faq-answer" hidden>
-              <p>Because it is formulated as lightweight liquid drops rather than a heavy wax or cream, it massages cleanly into dry skin in seconds without greasy residue.</p>
+              <p>Because it is formulated as lightweight liquid drops with DMSO rather than a thick wax cream, it absorbs cleanly in seconds without leaving stains on clothing.</p>
             </div>
           </div>
 
           <div class="faq-item">
             <button class="faq-question" type="button" aria-expanded="false">
-              <span>How often can I apply the drops?</span>
+              <span>How many drops should I apply each time?</span>
               <span class="faq-icon" aria-hidden="true">+</span>
             </button>
             <div class="faq-answer" hidden>
-              <p>Standard guidance is 3 to 4 drops massaged into the targeted area up to 3–4 times per day. Always check the directions on your bottle label.</p>
+              <p>Massage 3 to 4 drops onto clean, dry skin over the affected area up to 3–4 times per day. Always follow the directions on your bottle label.</p>
             </div>
           </div>
 
           <div class="faq-item">
             <button class="faq-question" type="button" aria-expanded="false">
-              <span>Why choose liquid drops over oral pain pills?</span>
+              <span>Is there a money-back guarantee?</span>
               <span class="faq-icon" aria-hidden="true">+</span>
             </button>
             <div class="faq-answer" hidden>
-              <p>Topical drops target the exact muscle or joint you want to soothe externally, avoiding the stomach discomfort sometimes associated with frequent oral tablets.</p>
-            </div>
-          </div>
-
-          <div class="faq-item">
-            <button class="faq-question" type="button" aria-expanded="false">
-              <span>Is my purchase protected by a guarantee?</span>
-              <span class="faq-icon" aria-hidden="true">+</span>
-            </button>
-            <div class="faq-answer" hidden>
-              <p>Yes, orders through the official checkout page are backed by the seller&apos;s money-back guarantee (review exact guarantee terms on the official order page).</p>
+              <p>Yes, purchases made through the official promotional checkout include the seller&apos;s money-back guarantee (confirm exact terms at checkout).</p>
             </div>
           </div>
         </div>
@@ -466,7 +553,7 @@
     </section>
   </main>
 
-  <!-- Clean Footer -->
+  <!-- Footer -->
   <footer class="site-footer">
     <div class="container">
       <div class="footer-top">
@@ -484,10 +571,10 @@
       </div>
 
       <p class="disclaimer">
-        <strong>Usage &amp; Safety Notice:</strong> For external use only. Avoid contact with eyes, mucous membranes, or broken skin. If discomfort persists longer than 7 days, worsens, or if you are pregnant, nursing, or under medical supervision, consult a qualified healthcare professional.
+        <strong>Usage Notice:</strong> For external use only. Avoid eyes and broken skin. If pain persists beyond 7 days or if pregnant/nursing, consult a qualified healthcare professional.
       </p>
       <p class="disclaimer">
-        <strong>Affiliate Disclosure:</strong> This site provides product information and links to the official merchant page via an affiliate link. We may receive a commission on qualifying orders at no extra cost to you.
+        <strong>Affiliate Disclosure:</strong> This site links to the official merchant page via an affiliate link and may earn a commission on qualifying orders at no extra cost to you.
       </p>
       <p class="copyright">&copy; <span id="year">2026</span> All rights reserved.</p>
     </div>
@@ -498,7 +585,7 @@
     <div class="container sticky-dock-inner">
       <div class="dock-meta">
         <span class="dock-title">Arctic Blast™</span>
-        <span class="dock-sub"><span class="live-dot" aria-hidden="true"></span> <span id="sticky-countdown">14:59</span> left · Low Stock</span>
+        <span class="dock-sub"><span class="live-dot" aria-hidden="true"></span> <span id="sticky-countdown">14:59</span> · Low Stock</span>
       </div>
       <a
         href="https://fc269-7h17jx1x75s28dl-duf8.hop.clickbank.net"
@@ -507,423 +594,6 @@
         rel="noopener noreferrer"
       >
         Click Here for Solution &rarr;
-      </a>
-    </div>
-  </div>
-
-  <script src="script.js"></script>
-</body>
-</html>
- />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css" />
-</head>
-<body>
-  <!-- Top FOMO Announcement Bar -->
-  <div class="top-fomo-bar" role="region" aria-label="Limited time offer">
-    <div class="container top-fomo-inner">
-      <div class="fomo-status">
-        <span class="pulse-dot" aria-hidden="true"></span>
-        <span><strong>High Demand Alert:</strong> Promotional batch pricing active for the next</span>
-        <span class="countdown-pill" id="top-countdown" aria-live="off">14:59</span>
-      </div>
-      <a href="https://fc269-7h17jx1x75s28dl-duf8.hop.clickbank.net" class="top-fomo-link" target="_blank" rel="noopener noreferrer">
-        Claim Yours Now &rarr;
-      </a>
-    </div>
-  </div>
-
-  <!-- Clean White Header -->
-  <header class="site-header" id="top">
-    <div class="container header-inner">
-      <a href="#top" class="logo" aria-label="Arctic Blast Home">
-        <span class="logo-icon" aria-hidden="true">
-          <svg width="26" height="26" viewBox="0 0 28 28" fill="none">
-            <rect width="28" height="28" rx="8" fill="#0284C7" />
-            <path d="M14 6.5C14 6.5 9 12.2 9 16a5 5 0 0 0 10 0c0-3.8-5-9.5-5-9.5Z" fill="#FFFFFF" />
-            <circle cx="12.5" cy="16.5" r="1.2" fill="#BAE6FD" />
-          </svg>
-        </span>
-        <span class="logo-text">Arctic Blast</span>
-      </a>
-
-      <nav class="desktop-nav" aria-label="Primary navigation">
-        <a href="#benefits">Benefits</a>
-        <a href="#ingredients">Ingredients</a>
-        <a href="#how-to-use">How to Use</a>
-        <a href="#faq">FAQ</a>
-      </nav>
-
-      <div class="header-actions">
-        <a href="https://fc269-7h17jx1x75s28dl-duf8.hop.clickbank.net" class="btn btn-fomo btn-sm" target="_blank" rel="noopener noreferrer">
-          Get Arctic Blast Now
-        </a>
-        <button
-          class="menu-toggle"
-          id="menu-toggle"
-          type="button"
-          aria-label="Toggle navigation menu"
-          aria-expanded="false"
-          aria-controls="mobile-nav"
-        >
-          <span class="menu-bar"></span>
-          <span class="menu-bar"></span>
-        </button>
-      </div>
-    </div>
-
-    <div class="mobile-nav" id="mobile-nav" hidden>
-      <div class="container mobile-nav-inner">
-        <a href="#benefits">Benefits</a>
-        <a href="#ingredients">Ingredients</a>
-        <a href="#how-to-use">How to Use</a>
-        <a href="#faq">FAQ</a>
-        <a href="https://fc269-7h17jx1x75s28dl-duf8.hop.clickbank.net" class="btn btn-fomo btn-full" target="_blank" rel="noopener noreferrer">
-          Claim Your Bottle Before Stock Runs Out &rarr;
-        </a>
-      </div>
-    </div>
-  </header>
-
-  <main>
-    <!-- Hero Section -->
-    <section class="hero">
-      <div class="container hero-grid">
-        <div class="hero-content">
-          <div class="eyebrow-pill">
-            <span class="eyebrow-dot" aria-hidden="true"></span>
-            Fast-Acting Topical Cooling Liquid Drops
-          </div>
-          <h1>Targeted cooling comfort in seconds. Zero greasy mess.</h1>
-          <p class="hero-subtitle">
-            Formulated with <strong>10% Menthol</strong>, <strong>3% Camphor</strong>, and <strong>DMSO</strong>, Arctic Blast liquid drops penetrate quickly to soothe sore muscles, stiff joints, and everyday backaches.
-          </p>
-
-          <!-- Primary FOMO Purchase Block -->
-          <div class="fomo-cta-box">
-            <div class="fomo-urgency-row">
-              <span class="stock-tag">
-                <span class="pulse-dot" aria-hidden="true"></span>
-                Limited Promotional Inventory
-              </span>
-              <span class="viewer-tag"><strong id="viewer-count">47</strong> people viewing this offer</span>
-            </div>
-
-            <a
-              href="https://fc269-7h17jx1x75s28dl-duf8.hop.clickbank.net"
-              class="btn btn-fomo btn-xl btn-full fomo-shimmer"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              <span>Yes! Claim My Arctic Blast Discount Now</span>
-              <span class="btn-arrow" aria-hidden="true">&rarr;</span>
-            </a>
-
-            <div class="fomo-guarantees">
-              <span>&#10003; Official Site Direct Checkout</span>
-              <span>&#10003; 60-Day Money-Back Guarantee</span>
-              <span>&#10003; Multi-Bottle Savings</span>
-            </div>
-          </div>
-        </div>
-
-        <!-- Clean White Product Showcase Card -->
-        <div class="hero-visual" aria-label="Arctic Blast product bottle illustration">
-          <div class="product-stage">
-            <div class="floating-chip chip-top">
-              <strong>10.0% Menthol</strong>
-              <span>Instant Cooling</span>
-            </div>
-
-            <svg class="bottle-svg" viewBox="0 0 280 340" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Arctic Blast Liquid Dropper Bottle">
-              <!-- Soft shadow -->
-              <ellipse cx="140" cy="306" rx="68" ry="12" fill="#E2E8F0" />
-              <!-- Dropper cap top -->
-              <rect x="126" y="28" width="28" height="44" rx="14" fill="#0F172A" />
-              <!-- Dropper collar -->
-              <rect x="114" y="66" width="52" height="22" rx="6" fill="#E2E8F0" />
-              <rect x="114" y="66" width="52" height="10" rx="4" fill="#F8FAFC" />
-              <!-- Bottle neck & shoulders -->
-              <path d="M118 88H162L184 114V282C184 290.837 176.837 298 168 298H112C103.163 298 96 290.837 96 282V114L118 88Z" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="2" />
-              <!-- Inner liquid subtle tint -->
-              <path d="M101 124H179V280C179 286.627 173.627 292 167 292H113C106.373 292 101 286.627 101 280V124Z" fill="#EFF6FF" />
-              <!-- Clean Label -->
-              <rect x="102" y="136" width="76" height="128" rx="10" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5" />
-              <rect x="102" y="136" width="76" height="32" rx="10" fill="#0284C7" />
-              <rect x="102" y="156" width="76" height="12" fill="#0284C7" />
-              <!-- Droplet badge -->
-              <path d="M140 144C140 144 134 150.5 134 154.5A6 6 0 0 0 146 154.5C146 150.5 140 144 140 144Z" fill="#FFFFFF" />
-              <!-- Label typography lines -->
-              <text x="140" y="190" text-anchor="middle" fill="#0F172A" font-family="Plus Jakarta Sans, sans-serif" font-size="13" font-weight="800">ARCTIC</text>
-              <text x="140" y="206" text-anchor="middle" fill="#0284C7" font-family="Plus Jakarta Sans, sans-serif" font-size="13" font-weight="800">BLAST</text>
-              <line x1="118" y1="218" x2="162" y2="218" stroke="#E2E8F0" stroke-width="1.5" />
-              <text x="140" y="234" text-anchor="middle" fill="#64748B" font-family="Inter, sans-serif" font-size="7.5" font-weight="600">COOLING PAIN</text>
-              <text x="140" y="245" text-anchor="middle" fill="#64748B" font-family="Inter, sans-serif" font-size="7.5" font-weight="600">RELIEF DROPS</text>
-              <rect x="122" y="252" width="36" height="8" rx="4" fill="#E0F2FE" />
-            </svg>
-
-            <div class="floating-chip chip-bottom">
-              <strong>3–4 Drops</strong>
-              <span>Non-Greasy Formula</span>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Benefits Section -->
-    <section class="section section-tint" id="benefits">
-      <div class="container">
-        <div class="section-header">
-          <span class="section-tag">Why Arctic Blast</span>
-          <h2>Clean, focused relief designed for everyday mobility.</h2>
-          <p>Skip chalky creams and harsh-smelling patches. Arctic Blast delivers fast-absorbing cooling liquid right where discomfort hits.</p>
-        </div>
-
-        <div class="card-grid-4">
-          <article class="clean-card">
-            <div class="card-icon" aria-hidden="true">
-              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M12 2v4m0 12v4M4.93 4.93l2.83 2.83m8.48 8.48 2.83 2.83M2 12h4m12 0h4M4.93 19.07l2.83-2.83m8.48-8.48 2.83-2.83" />
-              </svg>
-            </div>
-            <h3>Rapid Cooling Action</h3>
-            <p>High-strength 10% menthol activates skin cold receptors on contact for quick soothing comfort.</p>
-          </article>
-
-          <article class="clean-card">
-            <div class="card-icon" aria-hidden="true">
-              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z" />
-              </svg>
-            </div>
-            <h3>Fast Liquid Absorption</h3>
-            <p>Powered by DMSO as a transdermal carrier to absorb rapidly without sticky residue on your clothes.</p>
-          </article>
-
-          <article class="clean-card">
-            <div class="card-icon" aria-hidden="true">
-              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
-              </svg>
-            </div>
-            <h3>Topical &amp; Targeted</h3>
-            <p>Apply directly to knees, neck, shoulders, or lower back—avoiding the stomach upset of oral pills.</p>
-          </article>
-
-          <article class="clean-card">
-            <div class="card-icon" aria-hidden="true">
-              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
-                <circle cx="12" cy="12" r="9" />
-                <path d="M12 7v5l3 2" />
-              </svg>
-            </div>
-            <h3>Takes Just Seconds</h3>
-            <p>Massage 3 to 4 drops onto clean, dry skin up to 3–4 times daily with no complicated routine.</p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- Ingredients Section -->
-    <section class="section" id="ingredients">
-      <div class="container">
-        <div class="section-header">
-          <span class="section-tag">Formula</span>
-          <h2>Transparent ingredients backed by topical science.</h2>
-          <p>Every drop combines proven OTC topical analgesics with nourishing botanical oils.</p>
-        </div>
-
-        <div class="ingredients-grid">
-          <article class="ingredient-card">
-            <div class="ingredient-top">
-              <h3>Menthol</h3>
-              <span class="strength-pill">10.0% Active</span>
-            </div>
-            <p>Triggers cold receptors in the skin to create an immediate cooling effect that temporarily dulls localized pain signals.</p>
-          </article>
-
-          <article class="ingredient-card">
-            <div class="ingredient-top">
-              <h3>Camphor</h3>
-              <span class="strength-pill">3.0% Active</span>
-            </div>
-            <p>Works synergistically as a topical counter-irritant to soothe minor muscle aches, stiffness, and joint discomfort.</p>
-          </article>
-
-          <article class="ingredient-card">
-            <div class="ingredient-top">
-              <h3>DMSO</h3>
-              <span class="strength-pill">Carrier</span>
-            </div>
-            <p>Dimethyl Sulfoxide helps carry active cooling ingredients cleanly and rapidly into the skin barrier without heavy creams.</p>
-          </article>
-
-          <article class="ingredient-card">
-            <div class="ingredient-top">
-              <h3>Botanical Soothing Blend</h3>
-              <span class="strength-pill">Nourishing</span>
-            </div>
-            <p>Includes Emu Oil, Arnica Montana Flower Extract, St. John&apos;s Wort Oil, Aloe Vera, and Calendula to condition skin.</p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- How To Use -->
-    <section class="section section-tint" id="how-to-use">
-      <div class="container">
-        <div class="section-header">
-          <span class="section-tag">Simple Routine</span>
-          <h2>Three effortless steps to cooling comfort.</h2>
-        </div>
-
-        <div class="steps-grid">
-          <div class="step-card">
-            <span class="step-number">01</span>
-            <h3>Dispense 3–4 Drops</h3>
-            <p>Use the precision glass dropper to apply a few drops directly onto clean, dry skin over the sore area.</p>
-          </div>
-
-          <div class="step-card">
-            <span class="step-number">02</span>
-            <h3>Massage Gently</h3>
-            <p>Rub the liquid gently into the skin for a few seconds until fully absorbed, then wash your hands.</p>
-          </div>
-
-          <div class="step-card">
-            <span class="step-number">03</span>
-            <h3>Feel the Cooling Wave</h3>
-            <p>Enjoy fast-acting cooling relief that dries clean. Reapply up to 3–4 times daily as directed on the label.</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Dedicated FOMO Offer Section -->
-    <section class="section" id="order">
-      <div class="container">
-        <div class="fomo-offer-card">
-          <div class="offer-badge">
-            <span class="pulse-dot" aria-hidden="true"></span>
-            Limited-Time Bundle Pricing Active
-          </div>
-          <h2>Don&apos;t wait for stiffness to slow down your week.</h2>
-          <p class="offer-sub">
-            Stock moves fast when seasonal discounts go live. Lock in your official multi-bottle savings and 60-day money-back protection before the current batch sells out.
-          </p>
-
-          <div class="offer-timer-strip" aria-label="Offer countdown">
-            <div class="timer-block">
-              <span>Offer Reservation Expires In:</span>
-              <strong id="offer-countdown">14:59</strong>
-            </div>
-            <div class="timer-divider" aria-hidden="true"></div>
-            <div class="timer-block">
-              <span>Availability Status:</span>
-              <strong class="status-low">Low Stock — Ships Today</strong>
-            </div>
-          </div>
-
-          <a
-            href="https://fc269-7h17jx1x75s28dl-duf8.hop.clickbank.net"
-            class="btn btn-fomo btn-xl fomo-shimmer"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <span>Get Arctic Blast Now — Check Official Availability</span>
-            <span class="btn-arrow" aria-hidden="true">&rarr;</span>
-          </a>
-
-          <p class="offer-footnote">Secure official checkout · Backed by seller&apos;s money-back guarantee</p>
-        </div>
-      </div>
-    </section>
-
-    <!-- FAQ Section -->
-    <section class="section section-tint" id="faq">
-      <div class="container faq-container">
-        <div class="section-header">
-          <span class="section-tag">FAQ</span>
-          <h2>Frequently asked questions.</h2>
-        </div>
-
-        <div class="faq-list">
-          <div class="faq-item">
-            <button class="faq-question" type="button" aria-expanded="false">
-              <span>How fast does Arctic Blast start working?</span>
-              <span class="faq-icon" aria-hidden="true">+</span>
-            </button>
-            <div class="faq-answer" hidden>
-              <p>Because it combines 10% Menthol with fast-absorbing liquid drops, most users notice a crisp cooling sensation within minutes of massaging it into clean skin.</p>
-            </div>
-          </div>
-
-          <div class="faq-item">
-            <button class="faq-question" type="button" aria-expanded="false">
-              <span>Does it leave a greasy film or stain clothes?</span>
-              <span class="faq-icon" aria-hidden="true">+</span>
-            </button>
-            <div class="faq-answer" hidden>
-              <p>No. Unlike thick balms or heavy ointments, Arctic Blast uses lightweight liquid drops that absorb cleanly into the skin without leaving chalky residue.</p>
-            </div>
-          </div>
-
-          <div class="faq-item">
-            <button class="faq-question" type="button" aria-expanded="false">
-              <span>How many drops should I use each time?</span>
-              <span class="faq-icon" aria-hidden="true">+</span>
-            </button>
-            <div class="faq-answer" hidden>
-              <p>Typically 3 to 4 drops massaged gently into the affected area up to 3–4 times per day. Always follow the directions printed on your bottle label.</p>
-            </div>
-          </div>
-
-          <div class="faq-item">
-            <button class="faq-question" type="button" aria-expanded="false">
-              <span>Is there a money-back guarantee?</span>
-              <span class="faq-icon" aria-hidden="true">+</span>
-            </button>
-            <div class="faq-answer" hidden>
-              <p>Yes—orders placed through the official promotional checkout include the seller&apos;s money-back guarantee (verify exact terms on the checkout page).</p>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <!-- Footer -->
-  <footer class="site-footer">
-    <div class="container footer-inner">
-      <div class="footer-top">
-        <a href="#top" class="logo">
-          <span class="logo-text">Arctic Blast</span>
-        </a>
-        <a href="https://fc269-7h17jx1x75s28dl-duf8.hop.clickbank.net" class="btn btn-fomo btn-sm" target="_blank" rel="noopener noreferrer">
-          Order Official Product &rarr;
-        </a>
-      </div>
-
-      <p class="disclaimer">
-        <strong>Health &amp; Product Disclaimer:</strong> For external use only. Always read the complete product label for warnings before use. Do not apply to broken or irritated skin. If pain persists for more than 7 days, worsens, or if you are pregnant, nursing, or under medical care, consult a qualified healthcare professional.
-      </p>
-      <p class="disclaimer">
-        <strong>Disclosure:</strong> This page contains an affiliate link. If you purchase through the button on this site, the site owner may earn a commission at no additional cost to you. Pricing, bundles, and guarantee terms are governed by the official merchant checkout page.
-      </p>
-      <p class="copyright">&copy; <span id="year">2026</span> All rights reserved.</p>
-    </div>
-  </footer>
-
-  <!-- Sticky Bottom FOMO Bar -->
-  <div class="sticky-fomo-bar" id="sticky-fomo-bar" hidden>
-    <div class="container sticky-fomo-inner">
-      <div class="sticky-info">
-        <strong>Arctic Blast™ Cooling Drops</strong>
-        <span>Limited batch pricing · <span id="sticky-countdown">14:59</span> left</span>
-      </div>
-      <a href="https://fc269-7h17jx1x75s28dl-duf8.hop.clickbank.net" class="btn btn-fomo" target="_blank" rel="noopener noreferrer">
-        Get Arctic Blast Now &rarr;
       </a>
     </div>
   </div>
